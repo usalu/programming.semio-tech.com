@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title">
+  <title id="title">Space programming · Raumprogramm</title>
+  <rect x="4" y="4" width="152" height="152" rx="32" fill="#172333"/>
+  <rect x="30" y="30" width="58" height="62" rx="6" fill="#568b99"/>
+  <rect x="96" y="30" width="34" height="62" rx="6" fill="#dbe4ec"/>
+  <rect x="30" y="100" width="34" height="30" rx="6" fill="#e5a657"/>
+  <rect x="72" y="100" width="58" height="30" rx="6" fill="#8fb8a4"/>
+</svg>

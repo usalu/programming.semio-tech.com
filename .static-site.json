@@ -1,0 +1,892 @@
+{
+ "version": 1,
+ "host": "programming.semio-tech.com",
+ "release": "326d694eab36",
+ "files": [
+  {
+   "path": ".nojekyll",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "404.html",
+   "bytes": 3963,
+   "sha256": "2eccd93907d27543df7acdfbf503bf6c0dce0c6fe0d8bc70c79b8fd23bd347bf"
+  },
+  {
+   "path": "index.html",
+   "bytes": 3896,
+   "sha256": "e29b06cacdee7bf7698cd89f106de22106de6e093ab8289411acd40b4a741ee7"
+  },
+  {
+   "path": "og-image.png",
+   "bytes": 21827,
+   "sha256": "c7bab51a4925a380571694af6038283012fe8283552b94bffc9fc51304474382"
+  },
+  {
+   "path": "r/326d694eab36/PROOF.md",
+   "bytes": 971,
+   "sha256": "e051f04c6cfddce0bf88777cb68893c5d24fc873c3e328c8729678369340cd0d"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_AMS-Regular-BQhdFMY1.woff2",
+   "bytes": 28076,
+   "sha256": "0cdd387c9590a1a9f9794560022dbb59654a7d86f187aa0c81495ad42d3a7308"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_AMS-Regular-DMm9YOAa.woff",
+   "bytes": 33516,
+   "sha256": "30da91e84c893f875e252689faebdc590b2871145e8adc7f9a9d4dbd8ce0b251"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_AMS-Regular-DRggAlZN.ttf",
+   "bytes": 63632,
+   "sha256": "68534840bcfdd2bffb6f0e8deb48684dd01e7f04ea2813267577afb906de1d13"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Caligraphic-Bold-ATXxdsX0.ttf",
+   "bytes": 12368,
+   "sha256": "07d8e303ce4fc12b4bb54f1004170dd190a1f3db45d400fe68060df3e0897268"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Caligraphic-Bold-BEiXGLvX.woff",
+   "bytes": 7716,
+   "sha256": "1ae6bd7475590e97e7f145a89e09ccde322f7a6bc0b91607b1c8b8ee28290fed"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Caligraphic-Bold-Dq_IR9rO.woff2",
+   "bytes": 6912,
+   "sha256": "de7701e42cf1f4cf0b766c03fb27977207eee2f4fd5d76fa82188406da43ea4c"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Caligraphic-Regular-CTRA-rTL.woff",
+   "bytes": 7656,
+   "sha256": "3398dd02302557a793f2863f88e02d96ce10df2abffa07c8e9fa90775116e65c"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Caligraphic-Regular-Di6jR-x-.woff2",
+   "bytes": 6908,
+   "sha256": "5d53e70ad607c2352162dec9e0923fb54ecdafaccbf604cd8dcf7d00facb989b"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Caligraphic-Regular-wX97UBjC.ttf",
+   "bytes": 12344,
+   "sha256": "ed0b74372feefcbb9c0666b2e210da37b7e49fa7fbbf3eeb11db5f693dacfbb7"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Fraktur-Bold-BdnERNNW.ttf",
+   "bytes": 19584,
+   "sha256": "9163df9c7122432e6495b4229fa9071cf9ae86a758ae5efc4924ec2e1a6dbce1"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Fraktur-Bold-BsDP51OF.woff",
+   "bytes": 13296,
+   "sha256": "9be7ceb88004ab8ad124082246fbfcca4091e36385d4ec6ed1df67375dad50fb"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Fraktur-Bold-CL6g_b3V.woff2",
+   "bytes": 11348,
+   "sha256": "74444efd593c005e3f4573b44524704c0af0a937fe911cca9e94068d0d140d3f"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Fraktur-Regular-CB_wures.ttf",
+   "bytes": 19572,
+   "sha256": "1e6f9579e90e2cac37f8f60a597c436e075c114385652b7cbeb0dec0421291b3"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Fraktur-Regular-CTYiF6lA.woff2",
+   "bytes": 11316,
+   "sha256": "51814d270d06ff0255dba0799994fa4d8c84d11f09951d47595f4abb1f3602dc"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Fraktur-Regular-Dxdc4cR9.woff",
+   "bytes": 13208,
+   "sha256": "5e28753be717dac97f559f49bc10be9cf3c124ddcabda6659d11cb68febc6463"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Main-Bold-Cx986IdX.woff2",
+   "bytes": 25324,
+   "sha256": "0f60d1b897938ec918c8ce073092411baf9438f6739465693ff18b0f9d20b021"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Main-Bold-Jm3AIy58.woff",
+   "bytes": 29912,
+   "sha256": "c76c5d696297d51b9cb1639c7da4334f0e7dec81b42b11213b5e25ef671bb822"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Main-Bold-waoOVXN0.ttf",
+   "bytes": 51336,
+   "sha256": "138ac28d1663b3037e9c5f52371fa5c63d8324f4a38d22cd573e6ea3a3fd0cf8"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Main-BoldItalic-DxDJ3AOS.woff2",
+   "bytes": 16780,
+   "sha256": "99cd42a3c072d918f2f44984a807cf7aa16e13545fd0875fc07c6c65f99e715b"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Main-BoldItalic-DzxPMmG6.ttf",
+   "bytes": 32968,
+   "sha256": "70ee1f64a20f2048c21940ef46d0144fd215baa953ca69afd1e31e98544f708f"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Main-BoldItalic-SpSLRI95.woff",
+   "bytes": 19412,
+   "sha256": "a6f7ec0d846ac7ad975adb8959c37ed49b94acbc4ae436db9ce9e20287e4a64c"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Main-Italic-3WenGoN9.ttf",
+   "bytes": 33580,
+   "sha256": "0d85ae7cc30f23790a7f1a58c4a112fdca8aae769b6ba11429af1d98b1b6cb3a"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Main-Italic-BMLOBm91.woff",
+   "bytes": 19676,
+   "sha256": "f1d6ef86f3b11a528bd5185199bd2443ecb2b0dead96d88674b5a2c12be24bdf"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Main-Italic-NWA7e6Wa.woff2",
+   "bytes": 16988,
+   "sha256": "97479ca6cce906abc961ecac96faa5f9ca2e61b8e7670d475826bcdee9a7c267"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Main-Regular-B22Nviop.woff2",
+   "bytes": 26272,
+   "sha256": "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Main-Regular-Dr94JaBh.woff",
+   "bytes": 30772,
+   "sha256": "c6368d87e8a1a3a5d337623d83d8dc4b868f242a9ad476237d6f8d1e0f168cdc"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Main-Regular-ypZvNtVU.ttf",
+   "bytes": 53580,
+   "sha256": "d0332f52868370fd83ae7fa46470f90c8f2eab2fcf12bc4f88080b340c95a830"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Math-BoldItalic-B3XSjfu4.ttf",
+   "bytes": 31196,
+   "sha256": "f9377ab0271cda59af24bcffbd46a4d0c8a3572ffafdbb38de2ad5ea7b0d5ee5"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Math-BoldItalic-CZnvNsCZ.woff2",
+   "bytes": 16400,
+   "sha256": "dc47344dbb6cb5b655c8460d561f4df5f501b90c804ad3c6cec65fe322351ab1"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Math-BoldItalic-iY-2wyZ7.woff",
+   "bytes": 18668,
+   "sha256": "850c0af5c2238497febaf5e461d880bf458c341f42f4f330f1b1ab5698b1998e"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Math-Italic-DA0__PXp.woff",
+   "bytes": 18748,
+   "sha256": "8a8d244581371912b8f3f5a23e2437cb2a59cd9bcaebb0346e722c05737a2571"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Math-Italic-flOr_0UB.ttf",
+   "bytes": 31308,
+   "sha256": "08ce98e51b04d58945a301e639e02b6998af29fdfd61a7b8afdd07bbfc479d4a"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Math-Italic-t53AETM-.woff2",
+   "bytes": 16440,
+   "sha256": "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_SansSerif-Bold-CFMepnvq.ttf",
+   "bytes": 24504,
+   "sha256": "1ece03f79f95277d57dc7f6b435a74e1379b0d46104a8530286b60ff49369ea0"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_SansSerif-Bold-D1sUS0GD.woff2",
+   "bytes": 12216,
+   "sha256": "e99ae51144bf1232efcc1bfe5add36262c6866b0faab24fa75740e1b98577a62"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_SansSerif-Bold-DbIhKOiC.woff",
+   "bytes": 14408,
+   "sha256": "ece03cfd83e22c212cdef66feb8442d25a083beb988db3f1883f3f9738d750ba"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_SansSerif-Italic-C3H0VqGB.woff2",
+   "bytes": 12028,
+   "sha256": "00b26ac825e2095056396e0553b8ac26d3f8ad158c3826e28b4c45b385c4714a"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_SansSerif-Italic-DN2j7dab.woff",
+   "bytes": 14112,
+   "sha256": "91ee67500cc0129aa0ace3ac5c61ff1692102f0f31d02b69347fba35dcb75bf2"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_SansSerif-Italic-YYjJ1zSn.ttf",
+   "bytes": 22364,
+   "sha256": "3931dd81faed86ba021bb2bbdc36f5bed9a38d6b4f4077aca59b265aa1b02083"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_SansSerif-Regular-BNo7hRIc.ttf",
+   "bytes": 19436,
+   "sha256": "f36ea897e19f4a2e571d1e900e4e3710e438deb05a842486045ba0a3e616a4ad"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_SansSerif-Regular-CS6fqUqJ.woff",
+   "bytes": 12316,
+   "sha256": "11e4dc8a6471ff6d6ee561d53d10fde8f7489e798257ff449c5d37c197435605"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_SansSerif-Regular-DDBCnlJ7.woff2",
+   "bytes": 10344,
+   "sha256": "68e8c73ef42afd3ccec58bf0fba302cce448938e7fc020a5e31f8a952eee1342"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Script-Regular-C5JkGWo-.ttf",
+   "bytes": 16648,
+   "sha256": "1c67f068fea8bb09bf099c088b1cf64bd27516a6e07f4684344873564bb66a67"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Script-Regular-D3wIWfF6.woff2",
+   "bytes": 9644,
+   "sha256": "036d4e95149b69ff9bcc0cd55771efeb25ffa3947293e69acd78d5ac328c684b"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Script-Regular-D5yQViql.woff",
+   "bytes": 10588,
+   "sha256": "d96cdf2b3bdd4d64a8fd5f74a4c467f123a8a73931cd435889f08ffaf9bf947a"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Size1-Regular-C195tn64.woff",
+   "bytes": 6496,
+   "sha256": "c943cc986384f59e86bea5fd7dc50a9c4dfe567a7c05eb40d6790720dead97c9"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Size1-Regular-Dbsnue_I.ttf",
+   "bytes": 12228,
+   "sha256": "95b6d2f1a50173bfedb8c63e1d1c99b10427d0a4df4201cb44513b226951a22b"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Size1-Regular-mCD8mA8B.woff2",
+   "bytes": 5468,
+   "sha256": "6b47c40166b6dbe21a5dfca7718413f2147fd2399be1ba605d8ad39cedf25dfe"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Size2-Regular-B7gKUWhC.ttf",
+   "bytes": 11508,
+   "sha256": "a6b2099fb555c60e3a0db3a08842ebf1d732c6eb4e4bf44913613bed4fc4e39b"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Size2-Regular-Dy4dx90m.woff2",
+   "bytes": 5208,
+   "sha256": "d04c54219f9eaec6d4d4fd42dfb28785975a4794d6b2fc71e566b9cd6db842dd"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Size2-Regular-oD1tc_U0.woff",
+   "bytes": 6188,
+   "sha256": "2014c523c3210bcc166648c4d4cc57f05b747df07a24277bf71c51e67dc79e3d"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Size3-Regular-CTq5MqoE.woff",
+   "bytes": 4420,
+   "sha256": "6ab6b62e9b62dae2c00dd90f791bd10950be0ecc3490d7d6045f51c2e8fe0949"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Size3-Regular-DgpXs0kz.ttf",
+   "bytes": 7588,
+   "sha256": "500e04d54f0d51666332c9d2089aa803be22aa878eca539e59fa53c6e522b082"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Size4-Regular-BF-4gkZK.woff",
+   "bytes": 5980,
+   "sha256": "99f9c6750b489c9462bf04900bd3f939df9b829339daaaaa99ef5495cdddea58"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Size4-Regular-DWFBv043.ttf",
+   "bytes": 10364,
+   "sha256": "c647367d1dd4e162468717d020e1fc0f1dc5c26ebfdffbe55261713bf88c5877"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Size4-Regular-Dl5lxZxV.woff2",
+   "bytes": 4928,
+   "sha256": "a4af7d414440a1c1790825cfb700cf9cf43b0f2c4b04f0ebc523011ad9853ec0"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Typewriter-Regular-C0xS9mPB.woff",
+   "bytes": 16028,
+   "sha256": "e14fed02b1aba7ce9f5afd5844b5d0321b22351febc720e0de8b8723527609f7"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Typewriter-Regular-CO6r4hn1.woff2",
+   "bytes": 13568,
+   "sha256": "71d517d67827787cfabdf186914cc3358eda539e37931941f2b2fd4a21f68c0b"
+  },
+  {
+   "path": "r/326d694eab36/assets/KaTeX_Typewriter-Regular-D3Ib7_Hf.ttf",
+   "bytes": 27556,
+   "sha256": "f01f3e87d9c6a61c0c081ceb577abd864eb00a612f7ac1620dd6915fad2ef5aa"
+  },
+  {
+   "path": "r/326d694eab36/assets/framework_editor-CWGKKRWv.js",
+   "bytes": 59591,
+   "sha256": "c89ed17e36c11228daeb10b69cc2e04480fa814bb87be646a890decced2ec8b4"
+  },
+  {
+   "path": "r/326d694eab36/assets/framework_editor_bg-c2zLMVDT-BZg-rmo2.wasm",
+   "bytes": 4741063,
+   "sha256": "ddd6d58abd5de46e561cda1b9af3e774156a0cc600a8148ffca9f35442055049"
+  },
+  {
+   "path": "r/326d694eab36/assets/framework_os_node_graph-CDuQ8V5N.js",
+   "bytes": 77777,
+   "sha256": "5b866568edce9b2ddb74e5b861e11bf3dc6c5ebcb67fce6ffcd5531e041c9513"
+  },
+  {
+   "path": "r/326d694eab36/assets/framework_os_node_graph_bg-uxIlI9Tz-Dmt-OcXW.wasm",
+   "bytes": 11014640,
+   "sha256": "cb6322f3f0b2eaf6a8941ef04bc5f0cbd719ed1b97dbd6556aefecaf71a7b352"
+  },
+  {
+   "path": "r/326d694eab36/assets/framework_surface-DcbDlPgE.js",
+   "bytes": 69668,
+   "sha256": "1eacc92851fd1b3142696fb65b96ec5653bb8469cf36a9b4849b649666e4e2cf"
+  },
+  {
+   "path": "r/326d694eab36/assets/framework_surface_bg-D3rS4b2y-DSPu7d_F.wasm",
+   "bytes": 7113167,
+   "sha256": "3c4abaa6fe005d7ab454a76499ea3ff0e52491004514859c30b906591ffaf821"
+  },
+  {
+   "path": "r/326d694eab36/assets/index-D8wFVdsj.css",
+   "bytes": 288942,
+   "sha256": "57c06b138f6666710c3888b99ade6674f59de4d1ad8bd4a4b444c92e5528188f"
+  },
+  {
+   "path": "r/326d694eab36/assets/index-DPUiJEky.js",
+   "bytes": 42160,
+   "sha256": "0b2a1fe0ea970d8f0637918f25f23b793e5b4deb730496eb1a579d8df040029b"
+  },
+  {
+   "path": "r/326d694eab36/assets/katex-DLVrwanO.css",
+   "bytes": 28934,
+   "sha256": "9b8eb0b05728591a84e3bcee4f6a8b4368f94bd5f141c202695af9e6121e7d59"
+  },
+  {
+   "path": "r/326d694eab36/assets/katex-HP8lGamR.js",
+   "bytes": 284891,
+   "sha256": "e6f83a5c2e8e7c32763a19ed8575de5aaf4d0d2034eeef48a4753d07f50c07c8"
+  },
+  {
+   "path": "r/326d694eab36/assets/pdf-B9xD6m9y.js",
+   "bytes": 438467,
+   "sha256": "4089ef86afdbc1bc8137b47a22cdc9b6c64cf0311623a5e76b99795082425907"
+  },
+  {
+   "path": "r/326d694eab36/assets/pdf.worker.min-Bol1FlMW.js",
+   "bytes": 23671,
+   "sha256": "999e9fa9c90fe5776e61d9e6abd1291872a350789539141502da59b073657bb5"
+  },
+  {
+   "path": "r/326d694eab36/assets/pdf.worker.min-iDqQPrd3.mjs",
+   "bytes": 1255881,
+   "sha256": "486de5525e97da8603cee1080ebaf1f6f94ded26cd365df15a120bca96b7afae"
+  },
+  {
+   "path": "r/326d694eab36/assets/🔤️MapLabelSans-D12gYml4.ttf",
+   "bytes": 26772,
+   "sha256": "6e9112853217f39bc753c94ab0f16fd7dc57fa56003cfb981b0bb7b0c514487f"
+  },
+  {
+   "path": "r/326d694eab36/assets/🟦️--b8GrhpH.js",
+   "bytes": 32509,
+   "sha256": "70fa6d85f4dd35dd44d833070a4ed188cb2819b797b42ab825f150a84760f23c"
+  },
+  {
+   "path": "r/326d694eab36/assets/🟦️-3q4cmYQi.js",
+   "bytes": 1074817,
+   "sha256": "d5582090fc0252e2c408459daf56943b5bdf71339aff1e04b3c1890bbd4e31a8"
+  },
+  {
+   "path": "r/326d694eab36/assets/🟦️-BnuhLJ6X.css",
+   "bytes": 15869,
+   "sha256": "1243b61a71923367ce620fb944427c80c9b03e863e18374fcf4f74d6d06f63fc"
+  },
+  {
+   "path": "r/326d694eab36/assets/🟦️-CKb5oY6u.js",
+   "bytes": 44537,
+   "sha256": "b64f2433e739baf6360d05ed5401f2f0be3bb888498c0a7d8547da21df4ce3f5"
+  },
+  {
+   "path": "r/326d694eab36/assets/🟦️-CmParEWc.js",
+   "bytes": 29352,
+   "sha256": "f141b49485572414a2a81b09de070a23ee007e8d78f974c8a6cb9d465c158a74"
+  },
+  {
+   "path": "r/326d694eab36/assets/🟦️-Cw0_xOjW.js",
+   "bytes": 32773,
+   "sha256": "94ed26c314234749e4432678ae3f266977ec40b792470b8ae4a55ec3f78fa8fb"
+  },
+  {
+   "path": "r/326d694eab36/assets/🟦️-D4k68FxD.js",
+   "bytes": 67852,
+   "sha256": "0d665e057b98d36173bb990836d331bb90c8e4c1f6cf0deac81182548f79018a"
+  },
+  {
+   "path": "r/326d694eab36/assets/🟦️-FTFZA0so.js",
+   "bytes": 32006,
+   "sha256": "5a8d5ef1dd1188e3460cd31f670a1dc891f6f373d7617a3d90aa46953685c93f"
+  },
+  {
+   "path": "r/326d694eab36/assets/🟦️-G7j2Z3ah.js",
+   "bytes": 103898,
+   "sha256": "918a2585a4d1a0b79d029785d9c4b286ba0cc0442b252c1616e8e91a71e42e2d"
+  },
+  {
+   "path": "r/326d694eab36/assets/🟦️-gaRQ-Cm_.js",
+   "bytes": 7014473,
+   "sha256": "1ec954faf286d4ee2d9162c40ec486ef27a5991064f0409e06761a483a35bbe9"
+  },
+  {
+   "path": "r/326d694eab36/icon.svg",
+   "bytes": 540,
+   "sha256": "1ff50af642d0096cf39d7c6d4fc8a342622872be87cf54cf508f66a2d2b4ca47"
+  },
+  {
+   "path": "r/326d694eab36/renderer-modules/canvas-fonts/🔤️MapLabelSans.ttf",
+   "bytes": 26772,
+   "sha256": "6e9112853217f39bc753c94ab0f16fd7dc57fa56003cfb981b0bb7b0c514487f"
+  },
+  {
+   "path": "r/326d694eab36/renderer-modules/compiler-fonts/⌨️LibertinusMono-Regular.otf",
+   "bytes": 59264,
+   "sha256": "c1872d14ecedecc5fbf069ebd778a242c5f20f2687c5443f3409ff0a3b945d0d"
+  },
+  {
+   "path": "r/326d694eab36/renderer-modules/compiler-fonts/📖️LibertinusSerif-Regular.otf",
+   "bytes": 337132,
+   "sha256": "fcf06307a77367394fcb0ccb241e59eea70dba3d732be309647611224679c733"
+  },
+  {
+   "path": "r/326d694eab36/renderer-modules/compiler-fonts/🔤️NotoColorEmoji-subset.ttf",
+   "bytes": 152308,
+   "sha256": "ec69d141e4276776e952ecc10a5bd02f9282c96928de1787c25012fb2a18fb02"
+  },
+  {
+   "path": "r/326d694eab36/renderer-modules/compiler-fonts/🖋️LibertinusSerif-Italic.otf",
+   "bytes": 332312,
+   "sha256": "9a393d63d6e05f620d3dc0190dfd35a8ede58c0808cf0fc9de7fcb9c723e4c24"
+  },
+  {
+   "path": "r/326d694eab36/renderer-modules/compiler-fonts/🧮️LibertinusMath-Regular.otf",
+   "bytes": 588848,
+   "sha256": "ded714b0d3808af527438ed7a85f16933133f66a12104c4a83db4cc248888011"
+  },
+  {
+   "path": "r/326d694eab36/renderer-modules/emoji-fallback/🔤️outline.ttf",
+   "bytes": 888960,
+   "sha256": "eb77128c4f169a4790e48f8040b22ae310ae74ef9ef6bf8066664e375190a4f4"
+  },
+  {
+   "path": "r/326d694eab36/renderer-modules/icon-pack/🔣️.json",
+   "bytes": 883543,
+   "sha256": "72989cc5ce76f070972f1b0a1712d330d3ccbe5d267317a6167e04ece1fe25c4"
+  },
+  {
+   "path": "r/326d694eab36/renderer-modules/package-assets/🧰️framework/🔨️modules/📚️compiler/🌍️world/🔤️fonts/🔤️NotoColorEmoji-subset.ttf",
+   "bytes": 152308,
+   "sha256": "ec69d141e4276776e952ecc10a5bd02f9282c96928de1787c25012fb2a18fb02"
+  },
+  {
+   "path": "r/326d694eab36/renderer-modules/package-assets/🧰️framework/🔨️modules/🖼️assets/🔣️icons/🤖️generated/🔤️shortcodes/🔣️.json",
+   "bytes": 883543,
+   "sha256": "72989cc5ce76f070972f1b0a1712d330d3ccbe5d267317a6167e04ece1fe25c4"
+  },
+  {
+   "path": "r/326d694eab36/renderer-modules/package-assets/🧰️framework/🔨️modules/🖼️canvas/🖼️assets/🔤️MapLabelSans.ttf",
+   "bytes": 26772,
+   "sha256": "6e9112853217f39bc753c94ab0f16fd7dc57fa56003cfb981b0bb7b0c514487f"
+  },
+  {
+   "path": "r/326d694eab36/semio-boot.js",
+   "bytes": 44576,
+   "sha256": "4a759ba797e2e4341689e323dec93ed7b5352c46be686dcfba5bca1038e4d385"
+  },
+  {
+   "path": "r/326d694eab36/semio-parts/0a3fd9e7f767fda5c12e11dfc74c2bdb7d75acf3bc3ca6dfc8177fff136f979f.gzpart",
+   "bytes": 10982705,
+   "sha256": "0a3fd9e7f767fda5c12e11dfc74c2bdb7d75acf3bc3ca6dfc8177fff136f979f"
+  },
+  {
+   "path": "r/326d694eab36/semio-parts/1ae8c5ab6960234e39ca3a6c1b75d2158bd9662793914df8e1bb494d62efb2c3.gzpart",
+   "bytes": 20971520,
+   "sha256": "1ae8c5ab6960234e39ca3a6c1b75d2158bd9662793914df8e1bb494d62efb2c3"
+  },
+  {
+   "path": "r/326d694eab36/semio-parts/206f1ce41c8295c3173f2568b2acbf07607756177f7e912c57c738fd2b2e939e.gzpart",
+   "bytes": 20971520,
+   "sha256": "206f1ce41c8295c3173f2568b2acbf07607756177f7e912c57c738fd2b2e939e"
+  },
+  {
+   "path": "r/326d694eab36/🔌️plugin-modules/🏛️architect/semio_hub_architect_component.core2.wasm.gz.bin",
+   "bytes": 564,
+   "sha256": "5b2b78c6c3563127cd736776ad9497e290c185a5cf95558c42a70c31543cc889"
+  },
+  {
+   "path": "r/326d694eab36/🔌️plugin-modules/🏛️architect/semio_hub_architect_component.core3.wasm.gz.bin",
+   "bytes": 334,
+   "sha256": "5f0899031f3aa0a69562b5b174c6949593ae2fed46866b3698c89ca92bc97b2f"
+  },
+  {
+   "path": "r/326d694eab36/🔌️plugin-modules/🏛️architect/semio_hub_architect_component.js",
+   "bytes": 849680,
+   "sha256": "dc6fb900cddf1677423170659777de6721ddfd132512fe246847e96a6b9bab96"
+  },
+  {
+   "path": "r/326d694eab36/🔌️plugin-modules/🏛️architect/🌉️bridge.js",
+   "bytes": 85884,
+   "sha256": "37008bf155e11468926e9399c7c880a5a543edb1c8925fe1e2a6916ac63b9d6e"
+  },
+  {
+   "path": "r/326d694eab36/🔌️plugin-modules/🏛️architect/🔣️.json",
+   "bytes": 412008,
+   "sha256": "e5d2d22adf91b5f23046e3a80f9dad12e9161c61a4822719b2c5c88f0f8469a8"
+  },
+  {
+   "path": "r/326d694eab36/🔌️plugin-modules/🏛️architect/🛂️.descriptor.semio",
+   "bytes": 131706,
+   "sha256": "3944c50c6e4507767e73fc16f51eec79f949cf51586edeb85525e46c511d280d"
+  },
+  {
+   "path": "r/326d694eab36/🔌️plugin-modules/🏛️architect/🟨️.js",
+   "bytes": 33266,
+   "sha256": "c3f323c623ce4b388260a84726f120631c412d6ae967acbbac18b83502798e9c"
+  },
+  {
+   "path": "r/326d694eab36/🔌️plugin-modules/🏛️architect/🧾️receipt.json",
+   "bytes": 638,
+   "sha256": "692b69c2e6d630d85898027d7445d518de68c8497b961648e8d71f142e9d9830"
+  },
+  {
+   "path": "r/326d694eab36/🔌️plugin-modules/🧵️shard/🟨️shard-worker.js",
+   "bytes": 88147,
+   "sha256": "5e3c38d056b5d4f37389c74363df56566b60a7702614d4a85ee0b0115f914641"
+  },
+  {
+   "path": "r/326d694eab36/🔌️plugin-modules/🪞️vendor/🔤️guestslim-typst-fonts.bin",
+   "bytes": 8757072,
+   "sha256": "05c4bbb7d07a3ee0c77274d546a3a4c5942366ccbc82eedad18b4885aa21fc5a"
+  },
+  {
+   "path": "r/326d694eab36/🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/cli.js",
+   "bytes": 28474,
+   "sha256": "b5571c1337bf4b6245154fb9baf96728b29cf823419b8be527abf1ee3ec7a435"
+  },
+  {
+   "path": "r/326d694eab36/🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/clocks.js",
+   "bytes": 25315,
+   "sha256": "7ed79888774405719afb9811550108b4cb31a78b756bff58b75ab58f62c7539e"
+  },
+  {
+   "path": "r/326d694eab36/🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/common.js",
+   "bytes": 24186,
+   "sha256": "9355c9df515e911a55706034fc841422b0e122d5ccfcb2aa6d11518e7f2ddd8c"
+  },
+  {
+   "path": "r/326d694eab36/🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/config.js",
+   "bytes": 23690,
+   "sha256": "493bbe58b7530a7e9af89ae6bd05cfc6d1c6704f72a895663954a4a7c7609793"
+  },
+  {
+   "path": "r/326d694eab36/🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/environment.js",
+   "bytes": 24041,
+   "sha256": "351a33c109498214aab4b2e2637bf56cc5fbd7cecc90d207dec7450112545962"
+  },
+  {
+   "path": "r/326d694eab36/🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/filesystem.js",
+   "bytes": 34677,
+   "sha256": "dfc994833e06135b4545bf862a11f297b1a775f2bdea61ea3ee67775b9d30abf"
+  },
+  {
+   "path": "r/326d694eab36/🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/http.js",
+   "bytes": 55360,
+   "sha256": "41d2d5f82bb915b52edb1130127ff8c823e4029471924ca87ccdfe50705eb14e"
+  },
+  {
+   "path": "r/326d694eab36/🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/in-memory-filesystem.js",
+   "bytes": 44892,
+   "sha256": "bd8d17bc3e393bd2e61eb8ce68aa4d322da7cc70c2fd4641bc58a9187d16c035"
+  },
+  {
+   "path": "r/326d694eab36/🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/in-memory-http.js",
+   "bytes": 23977,
+   "sha256": "f837d426c2ce4d482b2e18dff1c04ca70d1c247369bd8ac8334e5c8d879a152c"
+  },
+  {
+   "path": "r/326d694eab36/🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/in-memory-sockets.js",
+   "bytes": 33314,
+   "sha256": "f45f35bbfb7be5774f05d86cfa2435270151a4470fa64732eeafbc8f26f1a520"
+  },
+  {
+   "path": "r/326d694eab36/🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/index.js",
+   "bytes": 23843,
+   "sha256": "a21ea2b48f7888c50f0fc9c3dd2875b42e24eedf092e793ff77ae35d444cd3b9"
+  },
+  {
+   "path": "r/326d694eab36/🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/io.js",
+   "bytes": 34414,
+   "sha256": "977c102c062a76492e3685af563affc67d8d4b3cd3fd2d84ff80f84ef4dd4aa7"
+  },
+  {
+   "path": "r/326d694eab36/🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/opfs-filesystem.js",
+   "bytes": 32527,
+   "sha256": "5a2f6f8933aa1763fef6bc34da360031761dbbd590a60bd007f7b16f0274084a"
+  },
+  {
+   "path": "r/326d694eab36/🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/random.js",
+   "bytes": 25520,
+   "sha256": "913045c152d862ab81503073832621beedb70c1bf45032f02abdd4443d523188"
+  },
+  {
+   "path": "r/326d694eab36/🔌️plugin-modules/🪞️vendor/🤝️bytecode-alliance/🪟️preview2-shim/sockets.js",
+   "bytes": 26011,
+   "sha256": "895c0f2dc511b25bfa3eeec47146b323531172d1570023033339701463a8ccaa"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/👆️cursor/↔️ew-resize/☀️light.svg",
+   "bytes": 894,
+   "sha256": "57e0e84534cec10a045f6de0b25bff009d5d9247c7684cf0dc2b2b4f9ba1967b"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/👆️cursor/↔️ew-resize/🌙️dark.svg",
+   "bytes": 894,
+   "sha256": "fd711a32ab7d062f5401f4c83166469744ec1a2bb054074a4133ea3fa389c455"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/👆️cursor/↕️ns-resize/☀️light.svg",
+   "bytes": 1949,
+   "sha256": "9cdd6f4c5a57f66b900626ec960c40d6347407210bbe9264ddc135eedd43ecaa"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/👆️cursor/↕️ns-resize/🌙️dark.svg",
+   "bytes": 899,
+   "sha256": "80a179dae1e4494083b93ad21941d38b39228251b427eb17498e554a2bc623a2"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/👆️cursor/↗️nesw-resize/🌙️dark.svg",
+   "bytes": 936,
+   "sha256": "0d8492a1a00354e9c01bff823b35996ba53df720560f49ed8974c4593d82a2af"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/👆️cursor/↘️nwse-resize/☀️light.svg",
+   "bytes": 2171,
+   "sha256": "bb1b0ff7850104d24d46f5ef20d2bc984a54f1b9380990d7726e3855b0931917"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/👆️cursor/↘️nwse-resize/🌙️dark.svg",
+   "bytes": 937,
+   "sha256": "9365f90dc5b39b8f1582ae0b1e33b0f038fb39385f4745a6d22f2fb6e09fcc63"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/👆️cursor/☑️selectable/☀️light.svg",
+   "bytes": 916,
+   "sha256": "7d53027470ab0b0d74b3e555dc6c62634bd8b5055392aca33eca10a13a09dbd6"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/👆️cursor/☑️selectable/🌙️dark.svg",
+   "bytes": 916,
+   "sha256": "d6205fb1742c1486bdb9c7de449da593b065545db71476d91f5af84b3cc38ffe"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/👆️cursor/✊️grabbing/☀️light.svg",
+   "bytes": 916,
+   "sha256": "4c336f725feb9ae795d29281c5e9df3a27a6a6c8d56587eae8554014e18c31a0"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/👆️cursor/✋️grab/☀️light.svg",
+   "bytes": 1960,
+   "sha256": "44e4eb60cd57e6f7ce2e57af8a085d3eaa23375ac87adb32c767e54369efe16d"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/👆️cursor/✋️grab/🌙️dark.svg",
+   "bytes": 916,
+   "sha256": "e23b81fe8d26806ff20a374633d3baa752fa1e5bb20aaf830d25b613b151267a"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/👆️cursor/🎯️crosshair/☀️light.svg",
+   "bytes": 1370,
+   "sha256": "10f6eb23295185bfc446e38241287dd21b3cd6a84b592207caaf535d32b1a2a3"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/👆️cursor/🎯️crosshair/🌙️dark.svg",
+   "bytes": 1370,
+   "sha256": "573e2ebf912bd82c52417817a1f455b03fadff47b24966e8152d888c8baa958e"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/👆️cursor/👆️pointer/☀️light.svg",
+   "bytes": 916,
+   "sha256": "0defc2ba589a77821255736ef4cb0728ba8e4fcb65e2f29f9f165fffc7e7fb1b"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/👆️cursor/👆️pointer/🖋️dark-source.svg",
+   "bytes": 1977,
+   "sha256": "579b8cfac923f6ec5ac56077b14b0721dd7caa1f8b5577b1932669143a890fdf"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/👆️cursor/🖱️default/☀️light.svg",
+   "bytes": 916,
+   "sha256": "d5926b93a436d5b01548d993387614fcf9634e9d08ecf2d00db3d1759ec80ce2"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/👆️cursor/🖱️default/🌙️dark.svg",
+   "bytes": 916,
+   "sha256": "3de1d11a8023823aa903f5f8a27a0b174841e2f6e80bb26680454f6088a998ff"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/👆️cursor/🚫️not-allowed/☀️light.svg",
+   "bytes": 916,
+   "sha256": "479163576971e861e0e81dc4efbf1edb0f463d2e1531d8792551d2ed02eb0eac"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/👆️cursor/🚫️not-allowed/🌙️dark.svg",
+   "bytes": 916,
+   "sha256": "8d4804bc9b548989ed26d8db15b38272e11bf1cabf9a30829bcba23663fdd10a"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/👆️cursor/🧭️move/✏️light-source.svg",
+   "bytes": 2503,
+   "sha256": "93ad9c24b72e5ab1ea6128a5abdeeff9e0e97fa3b036d038857a1dec213c9744"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/👆️cursor/🧭️move/🌙️dark.svg",
+   "bytes": 1373,
+   "sha256": "c0200c04cde53115c153ef9511ef04260e93826dc601103780ed100d642c50e9"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/👆️cursor/🪭️foldable/☀️light.svg",
+   "bytes": 916,
+   "sha256": "65bd5b3f031488aad72fdc9c34f1ddd13fb322f86c3d8867d29969d790585040"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/👆️cursor/🪭️foldable/🌙️dark.svg",
+   "bytes": 916,
+   "sha256": "33d9755d764d4a4f7a22083f2f3c435674746e77b044cf14ad1b12b81ac64aa2"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/🔤️fonts/⌨️share-tech-mono/🏛️latin/📖️regular/🗜️compressed.woff2",
+   "bytes": 13500,
+   "sha256": "41e6b9f297f7d9a2df2aaa274092f76d2f72711a15ca455f7f4f4f92caf16b72"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/🔤️fonts/😀️noto-emoji/🌍️regions/📖️regular/🗜️compressed.woff2",
+   "bytes": 7256,
+   "sha256": "98859e42c1e96017c640e297e566c0078f49e19ef37dff70026da32a1923260f"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/🔤️fonts/😀️noto-emoji/🌐️complete/📖️regular/🗜️compressed.woff2",
+   "bytes": 477596,
+   "sha256": "8500fcdc13b67bc10420c0adec5399f1ce9e30116babac07b3437a8b96ab09dc"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/🔤️fonts/😀️noto-emoji/🌿️nature/📖️regular/🗜️compressed.woff2",
+   "bytes": 112228,
+   "sha256": "44c3150bbd3093574e7c03d1f381996899073129a061dd631102a231ce8ea7cd"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/🔤️fonts/😀️noto-emoji/🍽️food/📖️regular/🗜️compressed.woff2",
+   "bytes": 51664,
+   "sha256": "42003afe1a95100ced020d0d6f83545a03fc78af3f74aea468f5f6d36950fd14"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/🔤️fonts/😀️noto-emoji/🎯️activities/📖️regular/🗜️compressed.woff2",
+   "bytes": 47492,
+   "sha256": "a9b6a6de69dd320861f0918e6317f7e893f53f61884126f91271d88ccfd0adb6"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/🔤️fonts/😀️noto-emoji/🔗️joined-forms/📖️regular/🗜️compressed.woff2",
+   "bytes": 13744,
+   "sha256": "a30505e73ddd37d3f3317663aa809a264dc2c6f841dc561d58441a9e729b0135"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/🔤️fonts/😀️noto-emoji/🔣️symbols/📖️regular/🗜️compressed.woff2",
+   "bytes": 34368,
+   "sha256": "dea9e72a5a998656a85ee574216e43b55f65785b47bffa41561e6881f92de53c"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/🔤️fonts/😀️noto-emoji/😀️faces/📖️regular/🗜️compressed.woff2",
+   "bytes": 67232,
+   "sha256": "d21273fd1d5cb812c44a1ca5fc41de5049b6ba8b07ed821de056336c02899b15"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/🔤️fonts/😀️noto-emoji/🚩️flags/📖️regular/🗜️compressed.woff2",
+   "bytes": 4848,
+   "sha256": "abf153413da680aeb69b5fc1fbe14b6808be8eb61855cb5350f79702a7f7c8bb"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/🔤️fonts/😀️noto-emoji/🧑️people/📖️regular/🗜️compressed.woff2",
+   "bytes": 59764,
+   "sha256": "5ce7d4a89e1b3e3ae88625ab1fd70b84bd97f52bb894a66c1624622a07a996f9"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/🔤️fonts/😀️noto-emoji/🧰️objects/📖️regular/🗜️compressed.woff2",
+   "bytes": 79040,
+   "sha256": "c35c764cdeab16a5487bf48ffeecd174faeac7f2a2de5e1f12a80a817cb6a3ab"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/🔤️fonts/😀️noto-emoji/🧳️travel/📖️regular/🗜️compressed.woff2",
+   "bytes": 51812,
+   "sha256": "ede5d2e88744d1e2491827d895d66c0be5f98b5d55bbd82e87f5f09bee69c545"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/🔤️fonts/😀️noto-emoji/🪉️supplement/📖️regular/🗜️compressed.woff2",
+   "bytes": 3648,
+   "sha256": "1d522d08fd0fa573c5802684a4cb6c0200210705786e4a26ae2a31b7b709a519"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/🔤️fonts/🚀️anta/➕️latin-ext/📖️regular/🗜️compressed.woff2",
+   "bytes": 12164,
+   "sha256": "b31ff3a632a1e4df08964049db703cdaf091aca674c44514a8d528e7839df40b"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/🔤️fonts/🚀️anta/🏛️latin/📖️regular/🗜️compressed.woff2",
+   "bytes": 15364,
+   "sha256": "f9ade076fedfdbe84bf33b952c796e8dd8144b85e3a79f9f5cfa128ac2fc06cc"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/🔤️fonts/🚀️anta/🔣️symbols/📖️regular/🗜️compressed.woff2",
+   "bytes": 7064,
+   "sha256": "00e8f758a05ab20500f9000e2e995beb7df1f7c5b0ec230958a4f8e7b70bc271"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/🔤️fonts/🚀️anta/🧮️math/📖️regular/🗜️compressed.woff2",
+   "bytes": 10232,
+   "sha256": "9f00923f9b73eb33d61d3278a6379ee960ec1548599d945d37c244b3f02cb05d"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/🔤️fonts/🧱️kelly-slab/➕️latin-ext/📖️regular/🗜️compressed.woff2",
+   "bytes": 6364,
+   "sha256": "ce508a8d017e586bdf7c8c984eb2e78817550a6ab917a7077f048157f4a0995c"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/🔤️fonts/🧱️kelly-slab/🏛️latin/📖️regular/🗜️compressed.woff2",
+   "bytes": 10004,
+   "sha256": "508677a72cd12739a71008d083096cfd96c1c35641275861a1e62ee394367f4a"
+  },
+  {
+   "path": "r/326d694eab36/🖼️assets/🔤️fonts/🧱️kelly-slab/🪆️cyrillic/📖️regular/🗜️compressed.woff2",
+   "bytes": 6384,
+   "sha256": "39382b33e0b3388c735c107e359c264de4cf2152b63e4e5d58b81693640e69e4"
+  },
+  {
+   "path": "semio-site.json",
+   "bytes": 837,
+   "sha256": "53cdbf4434bdf1a1d9350a8a7f0be3471c3059af93c8c6cb9cd43fc47935fda0"
+  },
+  {
+   "path": "semio-update-worker.js",
+   "bytes": 54078,
+   "sha256": "f85addea2946da0e6d308c8acbe9cdd8fd5cc41e6c1c0627663aba91262a9246"
+  },
+  {
+   "path": "🧾️packed.json",
+   "bytes": 50,
+   "sha256": "453be1f00dcc10d54b68ed928f6070a86a1a7db37d0ec8ba81ff09ab0ef4fe9b"
+  }
+ ]
+}

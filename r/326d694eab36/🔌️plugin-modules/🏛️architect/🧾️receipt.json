@@ -1,0 +1,13 @@
+{
+  "schema": "semio.plugin.component-receipt/v1",
+  "pluginId": "architect",
+  "packageId": "semio:architect",
+  "profile": "prototype",
+  "target": "wasm32-wasip2",
+  "wasmSha256": "0b8a6be14036a9b0271d5939aff7c8a913e9220698dac06ff69d1b8bba296eaa",
+  "wasmBytes": 341849997,
+  "semanticDescriptorSha256": "3944c50c6e4507767e73fc16f51eec79f949cf51586edeb85525e46c511d280d",
+  "toolchain": "rustc 1.99.0-nightly (9f36de775bc636c8e88c31a173c2bcb6995956a0)",
+  "sourceTreeDigest": "6e7b92da0ca88e2f7e1ef5e40f5362b15ec2ba42ef8e75e6e91565306232828b",
+  "provenanceSha256": "183762b629bd23220cf9b4f9c33e93eaf8328e46c9beba8d706d3698bb299c6e"
+}

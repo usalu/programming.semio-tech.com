@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <base href="/" />
+    <meta name="robots" content="noindex" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/r/326d694eab36/icon.svg" />
+    <script>
+      (function () {
+        var preferred = navigator.languages || [];
+        for (var index = 0; index < preferred.length; index++) {
+          var language = String(preferred[index]).slice(0, 2).toLowerCase();
+          if (language === "en" || language === "de") return document.documentElement.setAttribute("lang", language);
+        }
+      })();
+    </script>
+    <style>
+      html, body { height: var(--ui-available-height, 100dvh); margin: 0; }
+      body { display: grid; grid-template-rows: auto minmax(0, 1fr); }
+      #root { height: 100%; min-height: 0; }
+      .architect-proof { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .75rem; padding: .3rem .6rem; color: #24292f; background: #fff1c2; font: 600 .82rem/1.35 system-ui, sans-serif; }
+      .architect-proof a { color: #174e82; text-decoration: underline; }
+      html:lang(de) .architect-proof [lang="en"], html:lang(en) .architect-proof [lang="de"] { display: none; }
+    </style>
+    <link rel="modulepreload" crossorigin href="/r/326d694eab36/assets/🟦️--b8GrhpH.js">
+    <link rel="modulepreload" crossorigin href="/r/326d694eab36/assets/🟦️-G7j2Z3ah.js">
+    <link rel="modulepreload" crossorigin href="/r/326d694eab36/assets/🟦️-CmParEWc.js">
+    <link rel="stylesheet" crossorigin href="/r/326d694eab36/assets/index-D8wFVdsj.css">
+    <title>Architectural Programming · semio</title>
+    <meta name="description" content="Define architectural programs, requirements and adjacencies in your browser. · Architekturprogramme, Anforderungen und Nachbarschaften im Browser definieren." />
+    <link rel="canonical" href="https://programming.semio-tech.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="semio" />
+    <meta property="og:url" content="https://programming.semio-tech.com/" />
+    <meta property="og:title" content="Architectural Programming · semio" />
+    <meta property="og:description" content="Define architectural programs, requirements and adjacencies in your browser. · Architekturprogramme, Anforderungen und Nachbarschaften im Browser definieren." />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:image" content="https://programming.semio-tech.com/og-image.png" />
+    <meta property="og:image:alt" content="semio emblem · semio-Emblem" />
+    <meta name="twitter:card" content="summary" />
+    <script>(()=>{const t={"en":["Architectural Programming · semio","Define architectural programs, requirements and adjacencies in your browser."],"de":["Architekturprogrammierung · semio","Architekturprogramme, Anforderungen und Nachbarschaften im Browser definieren."]};const l=(navigator.languages||[]).map(v=>v.slice(0,2).toLowerCase()).find(v=>v in t);if(!l)return;document.documentElement.lang=l;document.title=t[l][0];document.querySelector('meta[name="description"]').content=t[l][1];})()</script>
+  </head>
+  <body class="w-screen overflow-hidden bg-background text-foreground">
+    <aside class="architect-proof">
+      <span lang="en">Proof of concept</span><a lang="en" href="./?example=demo">Open sample program</a>
+      <span lang="de">Machbarkeitsnachweis</span><a lang="de" href="./?example=demo">Beispielprogramm öffnen</a>
+    </aside>
+    <div class="h-full w-full" id="root"></div>
+    <noscript>
+      <p lang="en">This editor needs JavaScript. Switch it on and reload the page.</p>
+      <p lang="de">Dieser Editor benötigt JavaScript. Aktiviere es und lade die Seite neu.</p>
+    </noscript>
+  <script src="/r/326d694eab36/semio-boot.js"></script></body>
+</html>
